@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_calendar_fc31c</Name>
+  <AppVersion>2026-12-26T00:00:00Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.23051.22.0</CreatedByClientVersion>
+  <MinClientVersion>3.23051.22.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","sienaVersion":"20230511T053624Z-3.22022.23.0","deviceCapabilities":"","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","publisherVersion":"3.23051.22","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(0, 18, 107, 1)</BackgroundColor>
+  <DisplayName>Calendar</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"0fd7acf4-1151-4fa0-9ef3-50ec7dab19e2":{"id":"/providers/microsoft.powerapps/apis/shared_office365","displayName":"Office 365 Outlook","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1626/1.0.1626.3238/office365/icon.png","dataSources":["Office365Outlook"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["CalendarGetTables","GetEventsCalendarViewV2"]},"86b5d898-57e1-432f-bce9-f397e3df695e":{"id":"/providers/microsoft.powerapps/apis/shared_logicflows","displayName":"ロジック フロー","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1615/1.0.1615.3163/logicflows/icon.png","dataSources":["GetHolidays"],"dependencies":[],"dependents":[],"parameterHints":{"workflowName":{"value":"0f28af5b-bb68-49ee-93c7-2ff392ee3d09"},"workflowEntityId":{"value":"e648cfd1-29a5-ec11-983f-000d3acf622a"}},"parameterHintsV2":{"workflowName":{"value":"0f28af5b-bb68-49ee-93c7-2ff392ee3d09"},"workflowEntityId":{"value":"e648cfd1-29a5-ec11-983f-000d3acf622a"}},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["Run"]}}</ConnectionReferences>
+  <DatabaseReferences>{}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"dependencyid":"e648cfd1-29a5-ec11-983f-000d3acf622a","componenttype":29,"componenttypeplatformname":"Workflow"}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_calendar_fc31c_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_calendar_fc31c_DocumentUri.msapp</DocumentUri>
+</CanvasApp>
